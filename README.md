@@ -5,3 +5,10 @@ Nom - Enrique
 Cognom - Huertos
 Classe - 1r B
 Modalitat - Tecnologia
+
+Programes realitzats: 
+-Operacións
+-Condicionals
+-Bucles
+-Llistes 
+-Mastermind

@@ -39,10 +39,10 @@ while intentactual <= intents and not guanyat:
                     secret_restant.append(secret_code[i])
                     guess_restant.append(guess[i])
                 
-                for color in guess_restant:
-                    if color in secret_restant:
-                        correct_color += 1
-                        secret_restant.remove(color)
+            for color in guess_restant:
+                if color in secret_restant:
+                    correct_color += 1
+                    secret_restant.remove(color)
                     
             print("Resultat: " + "o" * correct_pos + "·" * correct_color + "x" * (longitud - correct_pos - correct_color))
             if correct_pos == longitud:
